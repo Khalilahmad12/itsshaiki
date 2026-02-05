@@ -1,11 +1,10 @@
 import React, { useEffect, useRef } from 'react';
 
 interface MusicPlayerProps {
-  autoPlay: boolean;
-  onSecretTrigger?: () => void;
+  autoPlay?: boolean; // optional
 }
 
-export const MusicPlayer: React.FC<MusicPlayerProps> = ({ autoPlay, onSecretTrigger }) => {
+export const MusicPlayer: React.FC<MusicPlayerProps> = ({ autoPlay = true }) => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
@@ -14,12 +13,10 @@ export const MusicPlayer: React.FC<MusicPlayerProps> = ({ autoPlay, onSecretTrig
       audioRef.current
         .play()
         .catch(() => {
-          console.log('Autoplay blocked by browser. User interaction required.');
+          console.log('Autoplay blocked by browser. Try clicking anywhere to start music.');
         });
     }
   }, [autoPlay]);
 
-  return (
-    <audio ref={audioRef} src="/song.mp3" loop />
-  );
+  return <audio ref={audioRef} src="/song.mp3" loop autoPlay />;
 };
