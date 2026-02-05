@@ -1,0 +1,11 @@
+{
+  "name": "birthday-surprise-for-brother",
+  "version": "1.0.0",
+  "description": "A festive birthday website",
+  "private": true,
+  "scripts": {
+    "start": "npx serve",
+    "dev": "npx serve"
+  },
+  "dependencies": {}
+}
