@@ -48,7 +48,7 @@ const App: React.FC = () => {
     triggerConfetti(true);
     
     // Play a silly sound effect for the Easter egg
-    const sillySound = new Audio("https://assets.mixkit.co/active_storage/sfx/2019/2019-preview.mp3");
+    const sillySound = new Audio("/song.mp3");
     sillySound.volume = 0.5;
     sillySound.play().catch(() => {});
 
@@ -128,7 +128,6 @@ const App: React.FC = () => {
             <h2 className="text-5xl sm:text-7xl font-black text-white italic tracking-tighter animate-rainbow-glow drop-shadow-[0_0_30px_rgba(255,255,255,0.8)] text-center px-4">
               ULTRA BROTHER MODE!!!
             </h2>
-            {/* Spinning disco rays background */}
             <div className="absolute inset-0 opacity-30 animate-spin-slow">
                {Array.from({ length: 12 }).map((_, i) => (
                  <div key={i} className="absolute inset-0 bg-gradient-to-t from-transparent via-white to-transparent" style={{ transform: `rotate(${i * 30}deg)` }}></div>
@@ -189,12 +188,9 @@ const App: React.FC = () => {
         <AIWisdom />
         
         <div className="h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent" />
-        
-        <MessageWall />
 
         <footer className="py-12 text-center text-slate-600 text-sm">
           Made with <span className="text-pink-500 cursor-pointer select-none active:scale-150 transition-transform inline-block" onClick={() => {
-              // Secret tap counter for footer heart
               const now = Date.now();
               const taps = (window as any)._heartTaps || [];
               const recentTaps = [...taps, now].filter(t => now - t < 2000);

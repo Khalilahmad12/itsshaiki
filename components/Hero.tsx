@@ -169,7 +169,7 @@ export const Hero: React.FC<HeroProps> = ({ onCelebrate }) => {
       <div className="relative z-10 space-y-8">
         <div className="relative inline-block mt-4">
           <img 
-            src="https://picsum.photos/seed/brother/400/400" 
+            src="/image-1.jpg" 
             alt="Brother" 
             className="w-48 h-48 rounded-full border-4 border-blue-500 object-cover shadow-2xl shadow-blue-500/20 mx-auto"
           />

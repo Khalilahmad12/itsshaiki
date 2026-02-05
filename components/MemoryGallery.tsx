@@ -3,12 +3,12 @@ import React from 'react';
 
 export const MemoryGallery: React.FC = () => {
   const memories = [
-    { id: 1, url: 'https://picsum.photos/seed/mem1/600/800', caption: 'The Classic Look' },
-    { id: 2, url: 'https://picsum.photos/seed/mem2/600/800', caption: 'Adventure Time' },
-    { id: 3, url: 'https://picsum.photos/seed/mem3/600/800', caption: 'Gaming Sessions' },
-    { id: 4, url: 'https://picsum.photos/seed/mem4/600/800', caption: 'Family Moments' },
-    { id: 5, url: 'https://picsum.photos/seed/mem5/600/800', caption: 'The Big Trip' },
-    { id: 6, url: 'https://picsum.photos/seed/mem6/600/800', caption: 'Just Being Us' },
+    { id: 1, url: '/image-7.jpg', caption: 'The Classic Look' },
+    { id: 2, url: '/image-2.jpg', caption: 'Adventure Time' },
+    { id: 3, url: '/image-4.jpg', caption: 'Gaming Sessions' },
+    { id: 4, url: '/image-3.jpg', caption: 'Nice Looking' },
+    { id: 5, url: '/image-5.jpg', caption: 'MashaAllah' },
+    { id: 6, url: '/image-1.jpg', caption: 'Soo Good' },
   ];
 
   return (
